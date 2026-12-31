@@ -1,0 +1,27 @@
+﻿target/
+*.class
+*.jar
+*.log
+node_modules/
+dist/
+.env
+.env.*
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+.vscode/
+*.iml
+# Audio storage: preserve folders, ignore actual audio files
+/audio-storage/*
+!/audio-storage/original/
+/audio-storage/original/*
+!/audio-storage/original/.gitkeep
+
+!/audio-storage/watermarked/
+/audio-storage/watermarked/*
+!/audio-storage/watermarked/.gitkeep
+processed/
+.DS_Store
+Thumbs.db
